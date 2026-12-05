@@ -1,0 +1,26 @@
+#include<stdio.h>
+void main (){
+int num,digit=0,sum=0;
+	scanf("%d",&num);
+	if(num<10000 || num>99999){
+		printf("Invalid input");
+	}
+	else{
+		while(num>0){
+			digit = num % 10;
+			sum = sum + digit;
+			num = num/10;
+		}
+		printf("%d",sum);
+	}
+		}
+	
+
+
+			
+			
+			
+		
+	
+	
+		
